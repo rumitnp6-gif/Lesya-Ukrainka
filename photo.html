@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Фото та факти</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background: linear-gradient(to bottom, #f5f0ff, #e6e0f8);
+}
+
+h1 {
+    text-align: center;
+    color: #7a1e4d;
+    font-size: 42px;
+}
+
+nav {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #7a1e4d;
+    font-weight: bold;
+}
+
+/* Галерея */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    
+}
+
+/* Картка */
+.card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transform: rotate(var(--rotate, 0deg));
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: rotate(0deg) scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    
+}
+
+/* Факт */
+.overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(122, 30, 77, 0.9);
+    color: white;
+    padding: 15px;
+    font-size: 14px;
+    transform: translateY(100%);
+    transition: 0.3s;
+}
+
+.card:hover .overlay {
+    transform: translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<h1>Цікавенькі факти</h1>
+
+<nav style="border-bottom: 2px solid rgba(122, 30, 77, 0.9); padding-bottom: 20px;">
+<a href="index.html">Головна</a>
+<a href="life.html">Життя</a>
+<a href="works.html">Творчість</a>
+<a href="quotes.html">Цитати</a>
+</nav>
+
+<div class="gallery">
+
+<div class="card" style="--rotate:-3deg;">
+    <img src="images/photo1.jpg" alt="Леся">
+    <div class="overlay">
+        Леся Українка знала понад 10 мов і самостійно вивчала латину та грецьку.
+    </div>
+</div>
+
+<div class="card" style="--rotate:2deg;">
+    <img src="images/photo2.jpg" alt="Леся">
+    <div class="overlay">
+        Справжнє ім'я — Лариса Косач.
+    </div>
+</div>
+
+<div class="card" style="--rotate:-2deg;">
+    <img src="images/photo3.jpg" alt="Леся">
+    <div class="overlay">
+        Через хворобу кісток вона часто писала лежачи.
+    </div>
+</div>
+
+<div class="card" style="--rotate:3deg;">
+    <img src="images/Photo4.jpg" alt="Леся">
+    <div class="overlay">
+        Вона подорожувала Єгиптом, Кримом, Грузією.
+    </div>
+</div>
+
+<div class="card" style="--rotate:-4deg;">
+    <img src="images/Photo5.jpg" alt="Леся">
+    <div class="overlay">
+        Її твори перекладені багатьма мовами світу.
+    </div>
+</div>
+
+<div class="card" style="--rotate:2deg;">
+    <img src="images/Photo6.png" alt="Леся">
+    <div class="overlay">
+        Псевдонім "Леся Українка" вона обрала ще в юності.
+    </div>
+</div>
+
+<div class="card" style="--rotate:-2deg;">
+    <img src="images/Photo7.jpg" alt="">
+    <div class="overlay">
+        Вона перекладала твори Гомера, Гейне та Байрона українською мовою.
+    </div>
+    </div>
+
+    <div class="card" style="--rotate:3deg;">
+    <img src="images/photo8.webp" alt="Леся">
+    <div class="overlay">
+        Навіть у періоди сильного болю вона продовжувала працювати над драмами та поезією, не дозволяючи хворобі визначати її життя.
+    </div>
+
+</div>
+
+<div class="card" style="--rotate:-3deg;">
+    <img src="images/photo9.jpg" alt="Леся">
+    <div class="overlay">
+        Вона активно підтримувала ідеї національної незалежності України.
+    </div>
+</div>
+
+<div class="card" style="--rotate:2deg;">
+    <img src="images/photo10.jpg" alt="Леся">
+    <div class="overlay">
+        Попри хворобу, вона створила понад 250 поезій.
+    </div>
+</div>
+
+<div class="card" style="--rotate:-4deg;">
+    <img src="images/photo11.jpg" alt="Леся">
+    <div class="overlay">
+        Вона листувалася з багатьма культурними діячами свого часу.
+    </div>
+</div>
+
+<div class="card" style="--rotate:1deg;">
+    <img src="images/photo12.jpg" alt="Леся">
+    <div class="overlay">
+        Померла у 1913 році в Грузії, але похована в Києві.
+    </div>
+</div>
+
+</div>
+
+</body>
+</html>

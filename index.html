@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Леся Українка</title>
+<style>
+body {font-family: Arial; margin: 40px; background:#f4f4f4;}
+h1 {color:#6b1e1e; justify-content: end;}
+nav a {margin-right:15px; text-decoration:none; color:#6b1e1e; font-weight:bold;}
+.card {background:white; padding:20px; border-radius:10px;}
+img {max-width:300px; border-radius:10px;}
+
+.card {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: appear 0.6s forwards;
+}
+
+@keyframes appear {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+</style>
+</head>
+<button onclick="window.scrollTo({top:0, behavior:'smooth'})"
+style="
+position:fixed;
+bottom:20px;
+right:20px;
+padding:10px 15px;
+border:none;
+border-radius:20px;
+background:#7a1e4d;
+color:white;
+cursor:pointer;
+">
+⬆
+</button>
+
+<body>
+
+<h1 style="display:flex; align-items:ctnter; justify-content:space-between; border-bottom:2px solid #6b1e1e; padding-bottom:10px;">
+    Все про Лесю Українку
+ <p style="text-align: left; font-style:italic; font-size:18px; line-height:1.5; max-width:600px; margin:auto; color: black;">
+«Сонце низенько пливе у полі,<br>
+І вітер ніжно грає з травою…<br>
+Душа злетіла у вільні простори,<br>
+Де серце співає і мріє знову.»
+</p>
+  
+    <img src="images/Lesia.jpg" alt="Леся Українка" style="width: 300ppx; border-radius:20px;">
+</h1>
+
+<nav>
+<a style="margin: 5 px;" href="life.html">Життя</a>
+<a style="margin: 5 px;" href="works.html">Творчість</a>
+<a style="margin: 5 px;" href="quotes.html">Цитати</a>
+<a href="photo.html">Цікавенькі факти</a>
+</nav>
+
+<div class="card" style=" margin-top: 10px; 
+            padding:40px; background:white; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+  <h1 style="font-size:40px; margin:7; color:#6b1e1e;">Леся Українка</h1>
+  <p>Ласкаво просимо! Тут ви знайдете цікаві факти, творчість і цитати Лесі Українки.</p>
+    <P><b>Леся Українка (1871–1913)</b> — видатна українська поетеса, драматург і громадська діячка. Вона зробила великий внесок у розвиток української літератури та культури. Її творчість відзначається глибокими патріотичними ідеями, силою духу та боротьбою за свободу. Леся Українка писала вірші, поеми та драми, часто звертаючись до історичних і філософських тем. Її твори досі надихають і залишаються актуальними.</P>
+   
+    <p>Твори Лесі Українки допомагають зрозуміти глибокі людські цінності — боротьбу за свободу, силу духу та відданість ідеалам. Вона показує, що навіть у складні часи хвороба чи обставини не можуть зламати волю людини. Читання її поезії і драм розвиває критичне мислення, емоційний інтелект і національну свідомість. Крім того, її творчість надихає на саморозвиток, відкриває багатство української мови і культури, і нагадує про важливість боротьби за власні переконання.</p>
+</div>
+
+ 
+</body>
+</html>
